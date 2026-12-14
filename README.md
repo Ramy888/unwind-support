@@ -11,9 +11,9 @@ This page is for support. The app's source code is not here.
 ## Try it
 
 You need a Jira Cloud site with Confluence. A free demo site from the Forge CLI (`forge site provision`) comes with a
-ready initiative, **MC-43**.
+ready initiative, **MC-43**, and Goals already connected to Jira. A brand-new empty site may not have that connection yet.
 
-1. Install Unwind from its install link, in Jira and in Confluence.
+1. Open the install link, choose your site and **tick Confluence** (it starts unticked). Press **Install**.
 2. Open an initiative that has a goal and at least three open child items.
 3. Choose **Unwind** from the app actions under the work item's title. The panel stays on that item.
 4. Press **Set up demo**. It links three fictional Confluence pages and assigns up to four open items to you, so you can
