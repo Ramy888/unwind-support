@@ -1,0 +1,40 @@
+# Unwind for Jira
+
+**Cancel the initiative. Keep its promises.**
+
+Unwind is a Forge app that previews cancelling a Jira initiative before anything changes. Each child item lands in one
+lane: **Stop**, **Finish**, **Keep** or **Review**. Work that also serves another live goal is protected, obligations in
+linked Confluence pages are found and quoted, and nothing is written until a person approves the exact list.
+
+This page is for support. The app's source code is not here.
+
+## Try it
+
+You need a Jira Cloud site with Confluence. A free demo site from the Forge CLI (`forge site provision`) comes with a
+ready initiative, **MC-43**.
+
+1. Install Unwind from its install link, in Jira and in Confluence.
+2. Open an initiative that has a goal and at least three open child items.
+3. Choose **Unwind** from the app actions under the work item's title. The panel stays on that item.
+4. Press **Set up demo**. It links three fictional Confluence pages and assigns up to four open items to you, so you can
+   play their owner. You need Edit Issues permission on the project.
+5. If the panel shows one step left, add a second goal to the item it names, wait about two minutes and press
+   **Refresh**. Guardian then vetoes stopping that item.
+6. Review each page, press **Ask Reader**, and accept or reject what it proposes.
+7. Confirm your items, then approve the list of writes.
+
+**Reset** undoes every write Unwind made. **Remove demo** gives the items back to their owners and unlinks the demo
+pages. The pages themselves stay in Confluence; delete them there if you want.
+
+## Known limits
+
+- Teamwork Graph can take about two minutes to show a new goal link. When it is busy, Unwind reads the links from Jira's
+  Goals field instead and says so.
+- Pages on another Atlassian site can't be read, so the items linked to them stay in Review.
+- Reader is limited to 100 model calls per installation. You can always add an obligation by hand.
+
+## Help
+
+Open an issue in this repository. Don't include private data from your site.
+
+[Privacy policy](PRIVACY.md)
