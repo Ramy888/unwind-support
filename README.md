@@ -10,7 +10,7 @@ This page is for support. The app's source code is not here.
 
 ## Try it
 
-You need an Atlassian account (the install link asks you to sign in) and a Jira Cloud site with Confluence where you are a site admin. No site? Get a free developer site at https://go.atlassian.com/cloud-dev. A free demo site from the Forge CLI (`forge site provision`) comes with an
+You need a Jira Cloud site with Confluence. A free demo site from the Forge CLI (`forge site provision`) comes with an
 initiative to use, **MC-43**, ready-made goals, and Goals already connected to Jira. A brand-new empty site may not have
 that connection yet.
 
